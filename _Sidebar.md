@@ -1,4 +1,4 @@
-- 🏠 [Home](https://github.com/spacerules/pardus-tampermonkey/wiki)
+🏠 [Home](https://github.com/spacerules/pardus-tampermonkey/wiki)
 ***
 
 <details>
